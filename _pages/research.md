@@ -7,26 +7,70 @@ author_profile: true
 type: widget_page
 ---
 
-I build genomic and functional-genetics resources for organisms that don't have them yet.
+<style>
+  .research-links { display:flex; flex-wrap:wrap; gap:.55rem 1.15rem; margin:1.2rem 0; font-size:.88rem; }
+  .research-links a { color:#8a3d5f; text-decoration:underline; text-underline-offset:.2em; text-decoration-color:#d6b7c5; }
+  .research-links a:hover, .research-links a:focus-visible { text-decoration-color:currentColor; }
+  .research-stats { margin:1.6rem 0 0; border-block:1px solid #e3d9dd; padding:1.1rem 0; }
+  .research-stats figcaption { margin:0 0 1rem; color:#655660; font-size:.83rem; text-align:left; }
+  .research-stats div { display:grid; width:100%; min-width:0; grid-template-columns:repeat(4,1fr); gap:1.2rem 0; }
+  .research-stats span { text-align:center; font-size:.79rem; line-height:1.4; padding:0 .4rem; color:#51494d; }
+  .research-stats span + span { border-left:1px solid #e3d9dd; }
+  .research-stats strong { display:block; font:normal clamp(1.35rem,2.6vw,1.9rem)/1.2 Georgia,serif; color:#8a3d5f; margin-bottom:.3rem; }
+  .page__content h2[id] { scroll-margin-top:6rem; }
+  .page__content .research-lead { font:italic 1.3rem/1.48 Georgia,serif; text-align:left; }
+  @media (max-width:760px) {
+    .research-stats div { grid-template-columns:repeat(2,1fr); }
+    .research-stats span:nth-child(3) { border:0; }
+  }
+</style>
 
-My work spans the full pipeline: long-read genome assembly, linkage and QTL mapping, comparative genomics and transcriptomics, and functional validation at the bench. Most of it has been in plant-parasitic nematodes, where reference infrastructure is thin or missing entirely and has to be built before any real genetics can happen.
+<p class="research-lead">I build genomic and functional genetics resources for organisms that do not have them yet.</p>
 
-# Genome Assembly and Linkage Mapping
+How can two strains of the same parasite have such different effects on a plant? During my PhD, I studied root-knot nematodes, microscopic worms that infect plant roots. To trace differences between strains back to their DNA, I first needed a reliable map of the genome.
 
-Root-knot Nematodes (RKNs) are devastating agricultural pests that cause billions of dollars in crop losses every year. _Meloidogyne hapla_ is a valuable model for studying these parasites because of its compact genome and flexible reproduction strategies that enable genetic research. In this work:
+I combine long-read sequencing, genome assembly, genetic mapping and comparative genomics with experiments at the bench. My work takes me from assembling chromosomes on a computer to looking for signs of infection in a bean root.
 
-- We generated a contiguous, chromosome-scale genome assembly of _M. hapla_ using a combination of long and short read sequencing technologies.
-- We validated our assembly with genetic maps and discovered significant structural variations between different strains of _M. hapla_ such as chromosome fusions and breakages.
-- We identified zones of extraordinarily high recombination on most chromosomes which were enriched in genes encoding secreted peptides most likely involved in parasitism. This suggests that recombination may be a key mechanism driving the evolution of new strategies to overcome plant defenses.
-- We found an unusual 16-nucleotide repeat at chromosome-ends instead of typical telomere repeats hinting at an alternative mechanism for telomere maintenance in this species.
+<figure class="research-stats">
+  <figcaption>Research highlights · <em>Meloidogyne hapla</em> genome and linkage map · Shakya et al., 2025</figcaption>
+  <div>
+    <span><strong>59.2 Mb</strong>Genome assembly</span>
+    <span><strong>16</strong>Scaffolds</span>
+    <span><strong>84</strong>F₂ lines mapped</span>
+    <span><strong>14.7 cM/Mb</strong>Genome-wide recombination rate</span>
+  </div>
+</figure>
 
-Our study provides important genetic and genomic resources for _M. hapla_ and sheds light on the role of genome architecture and recombination in shaping the evolution of parasitism in root-knot nematodes.
+<nav class="research-links" aria-label="On this research page">
+  <a href="#projects">Projects</a>
+  <a href="#future">Future directions</a>
+  <a href="#publications">Publications</a>
+  <a href="#talks">Talks</a>
+  <a href="#awards">Awards</a>
+  <a href="#review">Peer review</a>
+  <a href="#skills">Skills</a>
+</nav>
 
-<div style="margin: 1rem 0; padding: 1rem; background: #f0f0f0; border-radius: 8px;">
-  <strong>Read the paper:</strong> <a href="https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1013706" target="_blank" style="font-weight: bold;">View on PLOS Pathogens →</a>
+## Genome Assembly and Linkage Mapping
+{: #projects}
+
+How does the organization of a parasite’s genome shape its evolution? We used long reads, short reads and Hi-C data to assemble a chromosome-scale reference genome for the VW9 strain of _M. hapla_. We then compared the assembly with genetic maps to see how DNA segments pass from parents to offspring.
+
+- **Chromosome structure.** The maps revealed evidence of chromosome fusions, breaks and rearrangements between strains.
+- **Recombination.** We found sharply defined regions where DNA is exchanged unusually often. These regions were enriched in genes encoding predicted secreted peptides, some of which may play a role in parasitism.
+- **Chromosome ends.** We found an unusual 16-nucleotide repeat at chromosome ends, raising questions about how this species maintains its telomeres.
+
+**My contribution.** I assembled the reference genome and worked with collaborators to design the study, analyze and validate the results, prepare the figures and write the first draft.
+
+<div class="research-links">
+  <a href="https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1013706">PLOS Pathogens paper ↗</a>
+  <a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1265270/">NCBI BioProject ↗</a>
+  <a href="https://doi.org/10.5281/zenodo.15484846">Source data on Zenodo ↗</a>
+  <a href="https://github.com/Siddique-Lab/Mhapla_genome_paper">Analysis code ↗</a>
 </div>
 
-## Paper Highlights
+### Inside the genome
+
 <style>
   .gallery-container {
     max-width: 1200px;
@@ -35,10 +79,12 @@ Our study provides important genetic and genomic resources for _M. hapla_ and sh
 
   .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.5rem;
     margin-bottom: 2rem;
   }
+
+  @media (max-width:560px) { .gallery-grid { grid-template-columns:1fr; } }
 
   .gallery-item {
     cursor: pointer;
@@ -59,7 +105,7 @@ Our study provides important genetic and genomic resources for _M. hapla_ and sh
     height: 200px;
     object-fit: contain; /* Changed from cover to contain */
     display: block;
-    padding: 0.25rem; /* Add padding so images aren't cut off */
+    padding: 0.25rem; /* Add padding so images are not cut off */
   }
 
   .gallery-item-caption {
@@ -172,19 +218,19 @@ Our study provides important genetic and genomic resources for _M. hapla_ and sh
   <div class="gallery-grid">
     <div class="gallery-item" onclick="openModal(0)">
       <img src="/images/research/Fig1_HiC_Telomere_Repeats.jpg" alt="Hi-C contact map and telomere repeat distribution">
-      <div class="gallery-item-caption">Hi-C contact map &amp; telomere repeats</div>
+      <div class="gallery-item-caption">How the genome fits together in 16 scaffolds</div>
     </div>
     <div class="gallery-item" onclick="openModal(1)">
-      <img src="/images/research/FISH.jpg" alt="DNA FISH on condensed chromosomes">
-      <div class="gallery-item-caption">FISH on condensed chromosomes</div>
+      <img src="/images/research/FISH.jpg" alt="DNA Locating the unusual repeat at chromosome ends">
+      <div class="gallery-item-caption">Locating the unusual repeat at chromosome ends</div>
     </div>
     <div class="gallery-item" onclick="openModal(2)">
       <img src="/images/research/Marrey_Map.png" alt="Recombination landscape across scaffolds">
-      <div class="gallery-item-caption">Recombination landscape</div>
+      <div class="gallery-item-caption">Where recombination concentrates along the genome</div>
     </div>
     <div class="gallery-item" onclick="openModal(3)">
       <img src="/images/research/PSP_Distribution.png" alt="Effector enrichment in high-recombination zones">
-      <div class="gallery-item-caption">Effector enrichment in HRZs</div>
+      <div class="gallery-item-caption">Genes for predicted secreted peptides cluster in high-recombination regions</div>
     </div>
   </div>
 </div>
@@ -257,29 +303,31 @@ Our study provides important genetic and genomic resources for _M. hapla_ and sh
 </script>
 
 
-# Identification and Characterization of Effector Genes in _Meloidogyne hapla_
+## Identification and Characterization of Effector Genes in _Meloidogyne hapla_
 
 What makes one strain of _M. hapla_ avirulent and another virulent on the same host plant?
 
-Using the reference genome I assembled, I designed a cross between avirulent and virulent strains and led a QTL mapping study from cross design through fine-mapping. The trait resolved to a single major-effect locus on chromosome 8, which I narrowed to a small candidate interval and then to a single candidate gene. To test whether that gene was actually responsible, I knocked it down by RNAi and quantified the resulting infection phenotype in planta.
+**My contribution.** I designed a cross between the two strains and used the reference genome to lead a quantitative trait locus (QTL) mapping study. The trait resolved to a single major-effect locus on chromosome 8, which I narrowed to a small candidate interval and then to a single candidate gene. To test whether that gene was actually responsible, I knocked it down by RNAi and quantified the resulting infection phenotype in planta.
 
 This work combined comparative genomics, variant analysis, linkage mapping and functional validation, and is currently in preparation for publication.
 
 <div style="text-align: center; margin: 2rem 0;"> <img src="/images/research/Oct%2020,%202025_ProgressReport_PLPSeminar.png" alt="_M hapla_ infection on beans" style="max-width: 100%; border: 1px solid #ddd; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);"> <p style="margin-top: 0.5rem; color: #666; font-size: 0.9rem;">Infection of two strains of <em>Meloidogyne hapla</em> VW9 and LM on different bean varieties Nemasnap and BlackValentine. The pictures shown are roots infested with <em>M hapla</em> females and stained with Acid Fuchsin Dye.</p> </div>
 
-# Apollo Genome Browser
+## Apollo Genome Browser
 
 I maintain the Apollo genome browser for nematodes sequenced in the Siddique Lab at UC Davis.
 
-This provides our collaborators with an easy-to-use web interface to visualize the genomes, review evidence tracks and manually annotate the gene models. I deployed and maintain the instance end to end, including Docker containerization, server provisioning, access control and HTTPS certificate management, supporting real-time collaborative curation for a research community of more than ten people.
+More than ten researchers use the browser to compare evidence across data tracks and annotate gene models together in real time.
 
-<div style="margin: 1rem 0; padding: 1rem; background: #f0f0f0; border-radius: 8px;">
-  <strong>See more at:</strong> <a href="https://github.com/PallaviShakya/apollo_git" target="_blank" style="font-weight: bold;">Github Repository →</a>
+**My contribution.** I deployed Apollo using Docker, provisioned the server and manage access and HTTPS certificates.
+
+<div class="research-links">
+  <a href="https://github.com/PallaviShakya/apollo_git">Apollo deployment on GitHub ↗</a>
 </div>
 
  <div style="text-align: center; margin: 2rem 0;"> <img src="/images/research/Apollo.png" alt="Apollo Genome Browser Interface" style="max-width: 100%; border: 1px solid #ddd; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);"> <p style="margin-top: 0.5rem; color: #666; font-size: 0.9rem;">Apollo genome browser showing gene annotations and multiple data tracks for <em>Meloidogyne hapla</em></p> </div>
 
-# Earlier Research
+## Earlier Research
 
 **Developmental transcriptomics of potato cyst nematodes** — Laboratory of Nematology, Wageningen University (2020). I built a developmental transcriptomic time-series for two potato cyst nematode species from public RNA-seq data, mapped thousands of orthologous genes between them to examine evolutionary divergence and functional conservation, and applied clustering and multivariate methods to classify life stages that had no assigned annotation.
 
@@ -320,7 +368,15 @@ This provides our collaborators with an easy-to-use web interface to visualize t
   }
 </style>
 
+## Where I Want to Go Next
+{: #future}
+
+I want to understand how differences in genome structure translate into traits we can observe. When two individuals carry different arrangements of the same genes, what changes in how those genes are expressed? When do those differences matter for adaptation?
+
+I am especially interested in combining genome assemblies from multiple individuals with gene expression data and experimental measurements. I would like to bring this approach to species where a single reference genome captures only part of the diversity researchers encounter in the field.
+
 ## Publications
+{: #publications}
 
 <div class="pubs">
 
@@ -356,6 +412,7 @@ This provides our collaborators with an easy-to-use web interface to visualize t
 </div>
 
 ## Selected Talks
+{: #talks}
 
 <div class="rows">
 
@@ -397,6 +454,7 @@ This provides our collaborators with an easy-to-use web interface to visualize t
 </div>
 
 ## Awards &amp; Funding
+{: #awards}
 
 <div class="rows">
 
@@ -453,6 +511,7 @@ This provides our collaborators with an easy-to-use web interface to visualize t
 </div>
 
 ## Peer Review
+{: #review}
 
 <div class="rows">
 
@@ -474,6 +533,7 @@ This provides our collaborators with an easy-to-use web interface to visualize t
 </div>
 
 ## Skills &amp; Tools
+{: #skills}
 
 <div class="skills">
 
@@ -507,4 +567,14 @@ This provides our collaborators with an easy-to-use web interface to visualize t
     <span class="list">PyTorch, TensorFlow, Weights &amp; Biases; applied structure prediction (AlphaFold, ESMFold); supervised learning coursework (Stanford ML certificate)</span>
   </div>
 
+</div>
+
+## Beyond the Paper
+
+At UC Davis Biodiversity Museum Day, I introduced students, growers and families to the nematodes that live around plant roots. I also write about the people behind scientific discoveries and what it feels like to do research.
+
+<div class="research-links">
+  <a href="/writing/">Selected writing →</a>
+  <a href="/teaching/">Teaching and outreach →</a>
+  <a href="/about-me/#in-the-news">In the news →</a>
 </div>

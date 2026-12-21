@@ -39,11 +39,12 @@ redirect_from:
     I study organisms that do not yet have a map, and spend most of my time trying to make one.
   </p>
 
-  <nav style="text-align: center; margin: 56px 0 24px;">
-    <a href="/about-me/" style="text-decoration: none; color: #1d1d1f; font-weight: 500; font-size: 0.95rem; margin: 0 20px; padding-bottom: 6px; border-bottom: 1px solid transparent;">About me</a>
-    <a href="/research/" style="text-decoration: none; color: #1d1d1f; font-weight: 500; font-size: 0.95rem; margin: 0 20px; padding-bottom: 6px; border-bottom: 1px solid transparent;">Research</a>
-    <a href="/teaching/" style="text-decoration: none; color: #1d1d1f; font-weight: 500; font-size: 0.95rem; margin: 0 20px; padding-bottom: 6px; border-bottom: 1px solid transparent;">Teaching</a>
-    <a href="/books/" style="text-decoration: none; color: #1d1d1f; font-weight: 500; font-size: 0.95rem; margin: 0 20px; padding-bottom: 6px; border-bottom: 1px solid transparent;">Books</a>
+  <nav style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; margin: 56px 0 24px;">
+    <a href="/about-me/" style="text-decoration: none; color: #1d1d1f; font-weight: 500; font-size: 0.95rem; padding-bottom: 6px; border-bottom: 1px solid transparent;">About me</a>
+    <a href="/research/" style="text-decoration: none; color: #1d1d1f; font-weight: 500; font-size: 0.95rem; padding-bottom: 6px; border-bottom: 1px solid transparent;">Research</a>
+    <a href="/teaching/" style="text-decoration: none; color: #1d1d1f; font-weight: 500; font-size: 0.95rem; padding-bottom: 6px; border-bottom: 1px solid transparent;">Teaching</a>
+    <a href="/writing/" style="text-decoration: none; color: #1d1d1f; font-weight: 500; font-size: 0.95rem; padding-bottom: 6px; border-bottom: 1px solid transparent;">Writing</a>
+    <a href="/books/" style="text-decoration: none; color: #1d1d1f; font-weight: 500; font-size: 0.95rem; padding-bottom: 6px; border-bottom: 1px solid transparent;">Books</a>
   </nav>
 
   <p style="text-align: center; font-size: 0.88rem; color: #6e6e73; margin: 0 auto 80px; max-width: 460px; line-height: 1.6;">

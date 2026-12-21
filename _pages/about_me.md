@@ -68,7 +68,7 @@ And recently I have completed my PhD, where I worked on making sense of an organ
 
 <h2 class="label">The Organism</h2>
 
-Did I ever think I'd spend five years researching an organism I can't see with the naked eye? No. Did I enjoy it? Yes.
+Did I ever think I would spend five years researching an organism I cannot see with the naked eye? No. Did I enjoy it? Yes.
 
 <div class="figure-sm">
   <img src="/images/research/3wks_LM_1-1.jpeg" alt="M. hapla females in bean roots stained with acid fuchsin dye.">
@@ -77,7 +77,7 @@ Did I ever think I'd spend five years researching an organism I can't see with t
 
 What really drew me to this organism, a nematode called _Meloidogyne hapla_ was its potential. Using the long-read technologies we have now, we could assemble a chromosome-scale genome of this animal. Using the way it reproduces, we could even build a genetic map, something not yet possible in other _Meloidogyne_ species.
 
-Why did that matter? _Meloidogyne_ species are the most damaging plant-parasitic nematodes in the world, causing billions of dollars in crop losses. A genome and genetic map for this one organism can serve as a roadmap for studying other root-knot nematodes, and for building functional genetics tools like CRISPR, which still don't exist for this organism today.
+Why did that matter? _Meloidogyne_ species are the most damaging plant-parasitic nematodes in the world, causing billions of dollars in crop losses. A genome and genetic map for this one organism can serve as a roadmap for studying other root-knot nematodes, and for building functional genetics tools like CRISPR, which still do not exist for this organism today.
 
 This map is helping us understand how these nematodes break plant resistance. Using the genome, I traced that ability to a region on a single chromosome, and then to a candidate gene.
 <hr class="rule">
@@ -90,7 +90,7 @@ I have given talks at nematology conferences in the United States and Europe, bu
 
 <hr class="rule">
 
-<h2 class="label">In the News</h2>
+<h2 class="label" id="in-the-news">In the News</h2>
 
 <div class="press">
 
@@ -128,7 +128,7 @@ I also led a team of fourteen volunteers from the UK and Nepal, supporting small
 
 <hr class="rule">
 
-<p class="quote">Whether it's a genome, a poem, or a village water system, I am drawn to things that don't yet have a map, and to the work of making one.</p>
+<p class="quote">Whether it is a genome, a poem, or a village water system, I am drawn to things that do not yet have a map, and to the work of making one.</p>
 
 <div class="endlinks">
   <a href="/research/">Research</a>

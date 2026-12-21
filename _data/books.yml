@@ -1,6 +1,6 @@
 # Order here is the order on the page. Newest first.
 # isbn: pulls the cover automatically (Google Books, then Open Library). Leave blank for a colour tile.
-# full: filename (without .md) of a full review in _books/. Omit if there isn't one.
+# full: filename (without .md) of a full review in _books/. Omit if there is not one.
 - title: "Little Women"
   author: "Louisa May Alcott"
   isbn: "9780140390698"
@@ -22,12 +22,12 @@
 - title: "The Metamorphosis"
   author: "Franz Kafka"
   isbn: "9780553213690"
-  note: "I think I finally understand what Kafkaesque means, and I wasn't ready. I have never had a book affect me so physically."
+  note: "I think I finally understand what Kafkaesque means, and I was not ready. I have never had a book affect me so physically."
 
 - title: "Annihilation"
   author: "Jeff VanderMeer"
   isbn: "9780374104092"
-  note: "Beautifully written climate fiction that I could not put down. At moments I couldn't breathe or blink, and it left me asking what the world would look like without humans, or with nature-blended organisms."
+  note: "Beautifully written climate fiction that I could not put down. At moments I could not breathe or blink, and it left me asking what the world would look like without humans, or with nature-blended organisms."
   full: annihilation
 
 - title: "Rendezvous with Rama"
@@ -66,7 +66,7 @@
 - title: "Wild Swans: Three Daughters of China"
   author: "Jung Chang"
   isbn: "9780743246989"
-  note: "At times I wished this were fiction, because the events were so painful I kept thinking they couldn't be real. The strength and resilience of these three women made me cry, smile, and most of all, inspired me."
+  note: "At times I wished this were fiction, because the events were so painful I kept thinking they could not be real. The strength and resilience of these three women made me cry, smile, and most of all, inspired me."
 
 - title: "Gone with the Wind"
   author: "Margaret Mitchell"

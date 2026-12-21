@@ -13,4 +13,4 @@ Beth quietly absorbs love and gives it back a million times over, asking nothing
 
 Meg's path is the most different of any of the sisters, and she is the least discussed. Growing up, I always thought I never wanted to be like Meg. I often despised her for choosing less than what she deserves. She felt submissive and limiting. But re-reading the book made me see that she chose domesticity out of desire and not out of obligation. She has as much depth and ambition as Jo and Amy, and as much love and gentleness as Beth.
 
-I always love returning to this little book in winter. The first time I read it was in 2016, and I have re-read it more times than I could count. I know this won't be the last.
+I always love returning to this little book in winter. The first time I read it was in 2016, and I have re-read it more times than I could count. I know this will not be the last.
