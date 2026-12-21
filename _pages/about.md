@@ -47,7 +47,7 @@ redirect_from:
   </nav>
 
   <p style="text-align: center; font-size: 0.88rem; color: #6e6e73; margin: 0 auto 80px; max-width: 460px; line-height: 1.6;">
-    Currently looking for postdoctoral and industry roles in computational omics
+    Currently looking for postdoctoral and industry roles in computational omics, as well as science writer positions.
     <a href="mailto:pallavishakya1000@gmail.com" style="color: #8a3d5f; text-decoration: none;">Get in touch →</a>
   </p>
 </div>
